@@ -1,5 +1,7 @@
 # Setup
 
+> Note: Always reset the robot before you run these, use the `deadman` switch
+
 1. Be sure you are connected to the robot. 
 2. Open up terminal windows for each of the following: `SSH`, `move_group`, `michael_node.py`, `botLearner.py`, `nav_rviz` and `pyServer`
 3. Make sure you have built the latest code by `cd`-ing into the `cse481c`
@@ -14,7 +16,7 @@
 7. The robot should be almost left to center of the table, at a distance of 28" from Home and 25" from the Bar, measuring from the table farend to the robot torso
 
 ## Run the main code
-1. Reset the robot using the deadman switch ****IMPORTANT!!****
+1. **Reset the robot using the deadman switch** _**IMPORTANT!!**_
 2. cd into `barbot/frontend` and run `pyServer` or the python simplehttpserver
 3. For the following steps `setrobot astro`
 4. Run `roslaunch fetch_api move_group.launch`
